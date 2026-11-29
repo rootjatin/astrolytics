@@ -357,4 +357,49 @@ def breaking(state,t):
         arrow(im,(171,413),(at[0]+16,at[1]+10),GOLD)
     return im
 
+def scene(state,t):
+    return superposition(state,t) if VIDEO['scene']=='waves' else breaking(state,t)
+
+
+VIDEO = {'slug': '46_two_waves_pass_through_each_other',
+ 'title': 'Two Waves Pass Through Each Other',
+ 'headline': 'Two Waves Pass\nThrough Each Other',
+ 'scene': 'waves',
+ 'eyebrow': 'LINEAR SUPERPOSITION',
+ 'accent': '#83f3e4',
+ 'panel': '#0a1724',
+ 'model': 'LINEAR WAVE PACKETS / EXACT SUM',
+ 'seed': 4663,
+ 'sound': 47,
+ 'description': 'Two wave packets meet, briefly interfere and keep traveling. See each component and '
+                'their combined displacement.',
+ 'method': 'Two translating Gaussian-windowed cosine packets are added pointwise. This linear model '
+           'excludes nonlinear interactions.',
+ 'sources': [('OpenStax University Physics — Interference of Waves',
+              'https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves')],
+ 'cues': ['Two independent waves',
+          'The waves approach',
+          'The displacements add',
+          'Constructive interference',
+          'The packets separate',
+          'Each wave keeps traveling'],
+ 'beats': ['Two waves are moving toward each other. Watch what happens when they meet.',
+           'Each packet travels independently with the same shape and speed.',
+           'Where they overlap, their displacements add together at every point.',
+           'When the crests align, the combined height briefly becomes larger.',
+           'The packets move apart again. Neither wave has lost its original shape.',
+           'This is superposition: in a linear medium, waves pass through each other.'],
+ 'tags': ['shorts',
+          'science',
+          'python',
+          'math visualization',
+          'wave physics',
+          'simulation',
+          'educational'],
+ 'hashtags': '#Shorts #Mathematics #Wavephysics'}
+DURATION=36
+BEAT=6
+
+if __name__ == "__main__":
+    main()
 
