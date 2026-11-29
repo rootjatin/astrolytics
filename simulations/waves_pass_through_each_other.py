@@ -2,6 +2,9 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 # Output : https://www.youtube.com/shorts/8u2H8ZXfyNM
+
+#Sources 
+# OpenStax University Physics — Interference of Waves — https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves
 import argparse
 from functools import lru_cache
 import math
