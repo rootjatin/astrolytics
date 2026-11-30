@@ -401,3 +401,7 @@ VIDEO = {'slug': '47_the_mathematics_of_a_breaking_wave',
 DURATION=36
 BEAT=6
 
+
+if __name__ == "__main__":
+    main()
+
