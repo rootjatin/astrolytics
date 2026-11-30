@@ -356,4 +356,48 @@ def breaking(state,t):
         arrow(im,(171,413),(at[0]+16,at[1]+10),GOLD)
     return im
 
+def scene(state,t):
+    return superposition(state,t) if VIDEO['scene']=='waves' else breaking(state,t)
+
+
+VIDEO = {'slug': '47_the_mathematics_of_a_breaking_wave',
+ 'title': 'The Mathematics of a Breaking Wave',
+ 'headline': 'The Mathematics of\na Breaking Wave',
+ 'scene': 'breaking',
+ 'eyebrow': 'WAVE TRANSFORMATION',
+ 'accent': '#92e7dc',
+ 'panel': '#0a1724',
+ 'model': 'PARAMETRIC SCHEMATIC / NOT CFD',
+ 'seed': 4764,
+ 'sound': 52,
+ 'description': 'A water wave grows steeper as it moves across a shallowing seabed. Follow the '
+                'characteristic speed and the curling crest.',
+ 'method': 'The visual is a stylized parametric trochoidal cross-section with increasing height and '
+           'steepness. The shallow-water speed approximation c≈sqrt(gh) is explanatory; curling and '
+           'foam are schematic rather than a hydrodynamic prediction.',
+ 'sources': [('TU Delft coastal dynamics — Wave breaking',
+              'https://geo.libretexts.org/Bookshelves/Oceanography/Coastal_Dynamics_%28Bosboom_and_Stive%29/05%3A_Coastal_hydrodynamics/5.02%3A_Wave_transformation/5.2.5%3A_Wave_breaking')],
+ 'cues': ['A wave approaches shore',
+          'The water gets shallower',
+          'Long waves slow down',
+          'The crest grows steeper',
+          'The crest can overturn',
+          'Energy is dissipated'],
+ 'beats': ['A wave approaching the shore begins to change as the seabed rises.',
+           'In shallow water, long-wave speed is approximately the square root of gravity times depth.',
+           'As the water shallows, shoaling can make the wave taller and steeper.',
+           'Eventually, particle speeds near the crest can become too high for the wave to remain '
+           'stable.',
+           'The crest can spill forward or curl into an overturning lip, as illustrated here.',
+           'Breaking transfers organized wave energy into turbulence, foam, and motion.'],
+ 'tags': ['shorts',
+          'science',
+          'python',
+          'math visualization',
+          'wave physics',
+          'simulation',
+          'educational'],
+ 'hashtags': '#Shorts #Mathematics #Wavephysics'}
+DURATION=36
+BEAT=6
 
