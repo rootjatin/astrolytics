@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
+'''
+Sources
+FAREY SEQUENCES — https://en.wikipedia.org/wiki/Farey_sequence
+'''
 import argparse
 from functools import lru_cache
 import math
