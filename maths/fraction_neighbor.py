@@ -307,3 +307,40 @@ def scene(state,t):
     return im
 
 
+VIDEO = {'slug': '08_farey',
+ 'title': 'What Happens When You Connect Fractions to Their Neighbors?',
+ 'headline': 'What Happens When\nYou Connect Fractions\nto Their Neighbors?',
+ 'eyebrow': 'FAREY SEQUENCES',
+ 'accent': '#ffc078',
+ 'panel': '#0a1724',
+ 'model': 'FRACTION ARCS',
+ 'seed': 448,
+ 'sound': 62,
+ 'description': 'Draw an arch between zero and one. Now let’s fill the gap. '
+                'Each new fraction splits a gap. Together these arches form a '
+                'Farey diagram.',
+ 'method': 'Do it on both sides of one half. One third and two thirds appear. '
+           'Each round admits fractions with a larger denominator. Older '
+           'arches stay visible.',
+ 'sources': [('FAREY SEQUENCES',
+              'https://en.wikipedia.org/wiki/Farey_sequence')],
+ 'cues': ('Start with zero and one',
+          'Insert one half',
+          'Two new neighbors',
+          'Order by denominator',
+          'Look inside each arch',
+          'A map of fractions'),
+ 'beats': ('Draw an arch between zero and one. Now let’s fill the gap.',
+           'Add the top numbers and the bottom numbers separately. That gives '
+           'one half.',
+           'Do it on both sides of one half. One third and two thirds appear.',
+           'Each round admits fractions with a larger denominator. Older '
+           'arches stay visible.',
+           'Smaller arches nest inside older ones without crossing them.',
+           'Each new fraction splits a gap. Together these arches form a Farey '
+           'diagram.'),
+ 'tags': ['shorts', 'math', 'fraction arcs', 'python', 'math visualization'],
+ 'hashtags': '#Shorts #Math #Python'}
+
+if __name__ == "__main__":
+    main()
