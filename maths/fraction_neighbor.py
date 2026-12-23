@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
+# Output : https://www.youtube.com/shorts/b3ZmfxRTPyo
 '''
 Sources
 FAREY SEQUENCES — https://en.wikipedia.org/wiki/Farey_sequence
