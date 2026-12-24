@@ -2,6 +2,10 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 # Output : https://youtube.com/shorts/-lwQ-JBItlU?feature=share
+'''
+Sources
+KAPREKAR’S ROUTINE — https://en.wikipedia.org/wiki/6174
+'''
 import argparse
 from functools import lru_cache
 import math
