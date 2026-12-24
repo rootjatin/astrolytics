@@ -300,3 +300,40 @@ def scene(state,t):
     center(im,738,'6174 → 6174' if n==6174 else 'LARGEST − SMALLEST',GOLD,20)
     return im
 
+VIDEO = {'slug': '09_kaprekar',
+ 'title': 'The Number 6174 Keeps Pulling These Digits Back',
+ 'headline': 'The Number 6174\nKeeps Pulling These\nDigits Back',
+ 'eyebrow': 'KAPREKAR’S ROUTINE',
+ 'accent': '#9fe6ff',
+ 'panel': '#0a1724',
+ 'model': 'DIGIT SORTING',
+ 'seed': 449,
+ 'sound': 64,
+ 'description': 'Start with 3524. Sort the digits from largest to smallest, '
+                'then reverse them. With at least two different digits, '
+                'four-digit numbers reach 6174 within seven steps.',
+ 'method': 'Now sort the digits of 8352. This subtraction lands on 6174. The '
+           'digits of 6174 rearrange to 7641 and 1467. Subtract them.',
+ 'sources': [('KAPREKAR’S ROUTINE', 'https://en.wikipedia.org/wiki/6174')],
+ 'cues': ('Choose four digits',
+          'Subtract and repeat',
+          'Here comes 6174',
+          'Try one more round',
+          'A very different start',
+          'Same destination'),
+ 'beats': ('Start with 3524. Sort the digits from largest to smallest, then '
+           'reverse them.',
+           'Subtract the smaller number. Keep all four places, including '
+           'leading zeros.',
+           'Now sort the digits of 8352. This subtraction lands on 6174.',
+           'The digits of 6174 rearrange to 7641 and 1467. Subtract them.',
+           'Let’s try 1000. Watch what happens when the answer starts with '
+           'zero.',
+           'With at least two different digits, four-digit numbers reach 6174 '
+           'within seven steps.'),
+ 'tags': ['shorts', 'math', 'digit sorting', 'python', 'math visualization'],
+ 'hashtags': '#Shorts #Math #Python'}
+
+if __name__ == "__main__":
+    main()
+
