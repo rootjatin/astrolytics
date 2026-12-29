@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 # output : https://youtube.com/shorts/34-OLj6xzYY?feature=share
+'''
+Sources
+Lattice points — https://en.wikipedia.org/wiki/Sum_of_two_squares_theorem
+'''
 import argparse
 from functools import lru_cache
 import math
