@@ -334,4 +334,36 @@ def draw(im,b,u,t,a):
     v=vals[2 if b in (3,4) else 0]
     label(im,270,731,(' + '.join(str(w) for w in (32,16,8,4,2,1) if v&w) or '0')+f' = {v}',a,24)
 
+VIDEO = {'slug': '016_binary_clock',
+ 'title': 'I Made a Clock That Counts in Binary',
+ 'headline': 'A clock made\nof light',
+ 'eyebrow': '016    /    BINARY TIME',
+ 'accent': '#78dcff',
+ 'panel': '#091522',
+ 'model': 'BINARY TIME',
+ 'seed': 916,
+ 'sound': 73.42,
+ 'description': 'This clock has no hands. Each row adds up the lights that are '
+                'on. Eight plus four plus one. That’s how this clock writes '
+                'one in the afternoon.',
+ 'method': 'Each row encodes a whole field of 24-hour time. The simulated '
+           'clock starts at 12:59:36.',
+ 'sources': [('Binary time', 'https://en.wikipedia.org/wiki/Binary_clock')],
+ 'cues': ('Three rows of light',
+          'Read the weights',
+          'Read the hour',
+          'Watch the seconds',
+          'A double carry',
+          'Read it again'),
+ 'beats': ('This clock has no hands. Each row adds up the lights that are on.',
+           'Moving left, each light doubles in value, from one to thirty-two.',
+           'Eight plus four makes twelve. That’s the hour.',
+           'At fifty-nine, every light in the seconds row is on except four.',
+           'Seconds reset, minutes reset, and twelve turns into thirteen.',
+           'Eight plus four plus one. That’s how this clock writes one in the '
+           'afternoon.'),
+ 'tags': ['Binary time', 'math visualization', 'Python', 'number theory'],
+ 'hashtags': '#Shorts #Math #Python'}
 
+if __name__ == "__main__":
+    main()
