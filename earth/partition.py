@@ -2,6 +2,10 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 # https://youtube.com/shorts/s2GNe5x-tdo?feature=share
+'''
+Sources
+Integer partitions — https://en.wikipedia.org/wiki/Partition_(number_theory)
+'''
 import argparse
 from functools import lru_cache
 import math
