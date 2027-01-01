@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Offline vertical science Short. Dependencies: numpy, Pillow, FFmpeg."""
 # Output : https://youtube.com/shorts/Bio2iROy4Hc?feature=share
+'''
+Sources
+Odd numbers — https://en.wikipedia.org/wiki/Square_number
+'''
 import argparse
 from functools import lru_cache
 import math
