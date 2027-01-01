@@ -368,3 +368,6 @@ VIDEO = {'slug': '018_odd_squares',
  'tags': ['Odd numbers', 'math visualization', 'Python', 'number theory'],
  'hashtags': '#Shorts #Math #Python'}
 
+
+if __name__ == "__main__":
+    main()
